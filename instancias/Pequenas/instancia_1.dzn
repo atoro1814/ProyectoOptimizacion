@@ -1,0 +1,79 @@
+
+% --- Instancia Pequenas #1 ---
+% Este archivo es generado automáticamente por 'Generador_Completo_Grupo13.py'
+
+% Conjuntos
+N_TRABAJADORES = 7;
+N_DIAS = 7;
+N_TURNOS = 2;
+
+% Parametros
+
+% Demanda de personal [dia, turno]
+DEMANDA = 
+[| 6, 4
+	| 0, 2
+	| 3, 6
+	| 5, 1
+	| 2, 0
+	| 3, 5
+	| 0, 8 |];
+
+% Disposicion de personal [trabajador, dia, turno]
+DISPOSICION = 
+[| | 0, 10
+		| 8, 10
+		| 6, 10
+		| 5, 6
+		| 6, 4
+		| 3, 10
+		| 8, 5 |,
+
+| 1, 6
+		| 3, 0
+		| 1, 5
+		| 2, 6
+		| 0, 8
+		| 6, 1
+		| 1, 9 |,
+
+| 3, 1
+		| 4, 5
+		| 1, 0
+		| 8, 10
+		| 7, 1
+		| 1, 3
+		| 6, 2 |,
+
+| 1, 7
+		| 5, 4
+		| 6, 1
+		| 9, 3
+		| 8, 6
+		| 8, 8
+		| 6, 0 |,
+
+| 1, 9
+		| 1, 6
+		| 3, 5
+		| 10, 1
+		| 10, 3
+		| 5, 5
+		| 6, 8 |,
+
+| 9, 4
+		| 2, 1
+		| 1, 2
+		| 9, 7
+		| 6, 0
+		| 3, 10
+		| 10, 2 |,
+
+| 10, 6
+		| 5, 2
+		| 9, 4
+		| 0, 6
+		| 3, 5
+		| 10, 1
+		| 1, 8 |
+|];
